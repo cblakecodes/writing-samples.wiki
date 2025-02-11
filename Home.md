@@ -1,14 +1,15 @@
-# What is ![RegEx](regex_icon.png)?
-RegEx, or _Regular Expression_, is a pattern of characters that can be used to easily search for a specific type of match within a body of text. You can also run a mass search and replace function using regular expressions. [Regexr](https://regexr.com/) is a great website to help learn, build and test RegEx.
+# What is ![RegEx](regex_icon.png) RegEx?
+RegEx, or _Regular Expression_, is a pattern of characters that can be used to easily search for a specific type of match within a body of text. You could even run a mass search and replace function using regular expressions. [Regexr](https://regexr.com/) is a great website to help learn, build and test RegEx.
 
-## List of Basic Expressions
-Here is my text.
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
-
+## Table of Basic Expressions
+Let's take a look at some of the most basic expressions.
+| . | * | + | ? | \w | \s | \d | \b | [] | {} | () | \ | ^ | $ | 
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+| Full stop/dot/period character | Asterix | Plus sign | Question mark | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| Will match any character **apart from line breaks** | Will match **0 or more** occurrences of the preceding token | Will match **1 or more** occurrences of the preceding token | Will match **0 or 1** occurrences of the preceding token. If used after "*", it will match least possible amount of characters. | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|  | * | + | ? | \w | \s | \d | \b | [] | {} | () | \ | ^ | $ | 
 
 ## List of Advanced Expressions
-Here is my text.
+Let's take a look at some of the more advanced expressions.
 
  
